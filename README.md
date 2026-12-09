@@ -1,6 +1,6 @@
 # MattieIoAngular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.1.3.
+This project uses Angular 22 and Node.js 24.15 or later in the 24.x series. Run `npm ci` to install the locked dependencies.
 
 ## Development server
 
@@ -12,11 +12,11 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run `npm run build` to regenerate the GitHub Pages files in `docs/`.
 
 ## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Run `npm test -- --watch=false` to execute the unit tests via Vitest.
 
 ## Running end-to-end tests
 

@@ -255,7 +255,7 @@
       "title": "Portfolio Website",
       "description": "Easy to use and customizable portfolio website template. Built with native Css, JavaScript, and HTML. No frameworks or libraries used.",
       "demoUrl": "https://m29992.github.io/basic-portfolio-template/",
-      "codeUrl": "http://github.com/mattie/portfolio-template",
+      "codeUrl": "https://github.com/mattie/portfolio-template",
       "imageUrl": "../../assets/Images/Projects/mattieio.png",
       "technologies": [
         "HTML",
@@ -266,7 +266,7 @@
     {
       "title": "Wedding site",
       "description": "Custom-built wedding website with all relevant wedding details: event info, schedule, RSVP, travel tips, and registry links.",
-      "demoUrl": "http://mattie.io/wedding",
+      "demoUrl": "https://mattie.io/wedding",
       "codeUrl": "https://github.com/M29992/wedding",
       "imageUrl": "../../assets/Images/Projects/wedding.png",
       "technologies": [
@@ -281,8 +281,8 @@
     {
       "title": "E-Commerce store",
       "description": "Built a scalable e-commerce platform with ASP.NET Core and Angular, featuring user authentication, product management, and payment integration.",
-      "demoUrl": "http://example.com/demo/ecommerce-platform",
-      "codeUrl": "http://github.com/mattie/ecommerce-platform",
+      "demoUrl": "https://example.com/demo/ecommerce-platform",
+      "codeUrl": "https://github.com/mattie/ecommerce-platform",
       "imageUrl": "../../assets/Images/Projects/comingSoon.png",
       "technologies": [
         "ASP.NET Core",

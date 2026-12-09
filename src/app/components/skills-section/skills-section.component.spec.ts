@@ -1,3 +1,5 @@
+import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { AppModule } from '../../app.module';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { SkillsSectionComponent } from './skills-section.component';
@@ -8,7 +10,8 @@ describe('SkillsSectionComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ SkillsSectionComponent ]
+      imports: [AppModule],
+      providers: [provideHttpClientTesting()]
     })
     .compileComponents();
 

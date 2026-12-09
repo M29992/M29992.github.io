@@ -1,4 +1,4 @@
-import { NgModule } from '@angular/core';
+import { NgModule, provideZoneChangeDetection } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { HttpClientModule } from '@angular/common/http';
 
@@ -41,7 +41,7 @@ import { DataService } from './services/data.service';
     HttpClientModule,
 
   ],
-  providers: [DataService],
+  providers: [DataService, provideZoneChangeDetection()],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

@@ -58,12 +58,14 @@ describe('DataService', () => {
 
   it('should handle error response', () => {
     const mockErrorResponse = { status: 500, statusText: 'Server Error' };
-    const mockErrorMessage = 'Something went wrong; please try again later.';
 
     service.getData().subscribe(
-      () => fail('expected an error, not work experience'),
-      (error: string) => {
-        expect(error).toBe(mockErrorMessage);
+      {
+        next: () => { throw new Error('Expected an HTTP error'); },
+        error: (error) => {
+          expect(error.status).toBe(500);
+          expect(error.statusText).toBe('Server Error');
+        }
       }
     );
 

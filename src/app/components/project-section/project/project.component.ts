@@ -1,6 +1,7 @@
 import { Component, ElementRef, Input, Renderer2 } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-project',
   templateUrl: './project.component.html',
   styleUrls: ['./project.component.scss']
@@ -12,7 +13,7 @@ export class ProjectComponent {
   @Input() technologies: string[] = ['Angular', 'TypeScript', 'HTML', 'CSS'];
   @Input() demoUrl: string = 'https://github.com';
   @Input() codeUrl: string = 'https://github.com';
-  @Input() imageUrl: string = 'https://via.placeholder.com/150';
+  @Input() imageUrl: string = 'assets/Images/Projects/comingSoon.png';
 
   isPopupVisible: boolean = false;
 

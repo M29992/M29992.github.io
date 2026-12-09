@@ -1,16 +1,13 @@
 import { TestBed } from '@angular/core/testing';
-import { RouterTestingModule } from '@angular/router/testing';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { AppModule } from './app.module';
 import { AppComponent } from './app.component';
 
 describe('AppComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [
-        RouterTestingModule
-      ],
-      declarations: [
-        AppComponent
-      ],
+      imports: [AppModule],
+      providers: [provideHttpClientTesting()],
     }).compileComponents();
   });
 
@@ -20,16 +17,17 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have as title 'Mattie-io-Angular'`, () => {
+  it(`should have as title 'Mattie'`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('Mattie-io-Angular');
+    expect(app.title).toEqual('Mattie');
   });
 
-  it('should render title', () => {
+  it('should render the portfolio sections', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.content span')?.textContent).toContain('Mattie-io-Angular app is running!');
+    expect(compiled.querySelector('app-welcome-section')).not.toBeNull();
+    expect(compiled.querySelector('app-project-section')).not.toBeNull();
   });
 });

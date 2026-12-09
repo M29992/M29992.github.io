@@ -1,3 +1,4 @@
+import { AppModule } from '../../../app.module';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { NavRailComponent } from './nav-rail.component';
@@ -8,7 +9,7 @@ describe('NavRailComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ NavRailComponent ]
+      imports: [AppModule]
     })
     .compileComponents();
 
